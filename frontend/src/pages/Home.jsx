@@ -138,7 +138,7 @@ export const Home = () => {
                           <p className="font-medium text-gray-900">{placement.role}</p>
                           <p className="text-sm text-gray-600">{placement.company}</p>
                         </div>
-                        <div className="text-right">
+                              <div className="text-right">
                           <p className="font-semibold text-emerald-600">{placement.salary}</p>
                           <p className="text-xs text-gray-500">Placed today</p>
                         </div>
